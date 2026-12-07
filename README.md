@@ -1,29 +1,49 @@
 ## Hi, I'm Natalia 👋
 
-**Computational Linguist | Cognitive Scientist | ML Research Engineer**
+**Data Analyst & Research Engineer | Computational Linguist | Cognitive Scientist**
 
 I explore **communication in all its forms**—human-to-human, human-to-machine, and the fascinating space in between. With AI transforming how we interact with technology, I'm passionate about understanding what happens in people's minds when they communicate, and how we can make AI systems better partners in that process.
 
-### 🔬 Research Focus
+I work with real, messy data: SQL (BigQuery), Python and Tableau, from cleaning and quality checks to analysis and dashboards.
 
-**Current:** M2 Cognitive Science (Language, Communication & the Brain) at Aix-Marseille University  
+### 🔬 Research Experience
 
-**Core Interests:**
+**Now:** Research Engineer, Aix-Marseille University (2026–)
+**Education:** M2 Cognitive Science (Language, Communication & the Brain), Aix-Marseille University (2026)
+
+**What I've done:**
+- **Datasets and evaluation:** built annotated datasets for model fine-tuning and benchmarked speech recognition (ASR) systems
+- **Systematic literature review:** screened and extracted studies following PRISMA
+- **Dialogue analysis (Master's):** compared collaborative completions in human communications and LLMs, built on a multi-axis annotation scheme and a reproducible Python pipeline
+
+**Core interests:**
 - **Human-Machine Communication:** How people interact with AI systems and what makes those interactions successful
 - **Cognitive Linguistics:** What's happening in our minds when we speak, write, read, and listen
 - **LLM Evaluation & Behavior:** Making language models better at understanding human communication
 - **Data-Driven Language Analysis:** Using computational methods to uncover patterns in how we communicate
 
-I believe the rapid growth of AI makes human-in-the-loop research more critical than ever. We need to understand both sides -- how humans process language AND how machines can do it better.
+I believe the rapid growth of AI makes human-in-the-loop research more critical than ever. We need to understand both sides: how humans process language AND how machines can do it better.
 
 ### 💡 What I Do
 
-- **Language & Cognition:** Cognitive linguistics, conceptual metaphor theory, psycholinguistics
+- **Data Analysis & BI:** SQL (BigQuery), data cleaning and quality checks, source reconciliation, dashboards and reporting (Tableau, Looker Studio)
+- **Data Science:** Python (pandas, scikit-learn, nltk), R, statistical modeling, experimental design, reproducible pipelines (Git, Jupyter)
 - **Human-AI Interaction:** LLM evaluation, model behavior analysis, human-in-the-loop systems
-- **Computational Analysis:** Corpus linguistics, discourse analysis, statistical modeling
-- **Data Science:** Python (pandas, scikit-learn, nltk), R, SQL, Tableau, experimental design
+- **Language & Cognition:** Cognitive linguistics, conceptual metaphor theory, psycholinguistics, corpus and discourse analysis
 
 ### 🌟 Featured Projects
+
+#### Data analysis
+
+**[Bike Share User Profiling](https://github.com/Nata-Lu/Divvy-Bikes-Project)**
+Analysis of public trip data from Chicago's bike-share network to compare subscribers and casual riders: time of day, trip duration and how usage changes over the year.
+`SQL (BigQuery)` `Tableau`
+
+**[LinkedIn Network Growth Analysis](https://github.com/Nata-Lu/Linkedin-Network-Analysis)** · `Python` `Tableau`
+Data-driven analysis of professional network growth strategies -- helping clients understand human communication patterns in professional contexts. 
+`Python` `Tableau`
+
+#### Language and AI research
 
 **[BabyLM Size Concepts Evaluation](https://github.com/Nata-Lu/babylm-size-concepts-evaluation)**  
 Do language models actually understand sensory concepts like "big" and "small"? I developed a Winograd-style benchmark to test this, evaluating smaller models via log-probability and larger models through prompting.  
@@ -37,20 +57,14 @@ Analyzing collaborative completions in spontaneous conversation -- exploring how
 How do our native language sounds shape what we can hear in a new language? Using computational modeling to quantify perceptual patterns in multilingual learning.  
 `Python` `scikit-learn` `Computational Phonetics` `Psycholinguistics`
 
-**[LinkedIn Network Growth Analysis](https://github.com/Nata-Lu/Linkedin-Network-Analysis)**  
-Data-driven analysis of professional network growth strategies -- helping clients understand human communication patterns in professional contexts.  
-`Python` `Tableau` `Network Analysis` `Data Visualization`
-
-**[Bike Share User Profiling](https://github.com/Nata-Lu/Divvy-Bikes-Project)**  
-Customer segmentation analysis using SQL and Tableau to understand user behavior patterns.  
-`SQL` `Tableau` `Business Analytics`
-
 ### 🛠️ Technical Stack
 
-**Programming:** Python, R, SQL  
-**Data Science:** pandas, numpy, scikit-learn, statistical modeling  
-**Visualization:** Tableau, matplotlib, seaborn, ggplot2, Excel  
-**Research Methods:** Experimental design, psycholinguistic methods, human-in-the-loop evaluation, corpus analysis  
+**Data & BI:** SQL, Tableau, Looker Studio, Excel (advanced)
+**Cloud data warehouses:** BigQuery; Snowflake (learning)
+**Programming:** Python, R
+**Data Science:** pandas, numpy, scikit-learn, statistical modeling
+**Visualization:** matplotlib, seaborn, ggplot2
+**Research Methods:** Experimental design, psycholinguistic methods, human-in-the-loop evaluation, corpus analysis
 **Tools:** Git, Jupyter, RStudio, Google Colab
 
 ### 🌍 Languages
